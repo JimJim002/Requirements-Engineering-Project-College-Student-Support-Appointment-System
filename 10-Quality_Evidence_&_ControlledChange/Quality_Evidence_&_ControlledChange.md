@@ -14,8 +14,8 @@
 ## 2. Genuine Defects
 ### FR-04
 * Before Statement: The system shall allow an authorised user to book an available appointment slot for a selected date and sends a confirmation notification.
-* After Statement: The system shall allow an authorised user to book an available appointment for a selected date and displays a booking confirmation receipt.
-* Source: Week 3 (Functional Requirements) and Week 8 (Seven-Field Catalogue): The after statement separates two concerns that were featured in the before statement so it focuses on only one concern.
+* After Statement: The system shall allow an authorised user to book an available appointment slot for a selected date.
+* Source: Week 3 (Functional Requirements) and Week 8 (Seven-Field Catalogue): The after statement separates two concerns that were featured in the before statement so it focuses on only one concern, as CFR-02 already covers the concern with the confirmation notification.
 
 ### NFR-C03
 * Before Statement: The system shall allow the student to complete their booking journey using keyboard only without needing a mouse.
@@ -32,7 +32,7 @@
 * Open Question: Is it required for the user to enter a reason of cancellation or is it completely optional for the cancellation process (mandatory vs optional).
 
 ## 5. Quality Checkpoint
-* Demonstrated Correction: FR-04 new after statement separates two concerns so that it only focuses on one concern. NFR-C03 new after statement provides better clarity for the scope of the booking walkthrough.
+* Demonstrated Correction: FR-04 new after statement separates two concerns so that it only focuses on only one concern. NFR-C03 new after statement provides better clarity for the scope of the booking walkthrough.
 * Unresolved Question: Needs confirmation from administrative staff on whether entering a cancellation reason is mandatory or optional.
 
 ## 6. Reflection
