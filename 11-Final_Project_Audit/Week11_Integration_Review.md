@@ -48,4 +48,18 @@
 
 
 ## 2. Justified Fixes
+### FR-04
+* Issue: The original Week 3 FR-04 bundles up multiple concerns (booking available appointment slots for a selected date and sends a confirmation notification). A functional requirement should focus only one concern.
+* Fix: In Week 10, FR-04 focuses only on a single concern (booking available appointment slots for a selected date), while the concern about the confirmation notification is covered by CFR-02.
+* Correction:
+     * Before Statement: The system shall allow an authorised user to book an available appointment slot for a selected date and sends a confirmation notification.
+     * After Statement: The system shall allow an authorised user to book an available appointment slot for a selected date.
 
+### NFR-C03
+* Issue: The original Week 8 NFR-C03 refers to the "booking journey" too vaguely as it doesn't define what the booking workflow entails or what screens were included.
+* Fix: In Week 10, NFR-C03 now clarifies the core booking walkthrough (SCREENS 1 to 3) and the booking management walkthrough (SCREENS 4 to 6).
+* Correction:
+  * Before Statement: The system shall allow the student to complete their booking journey using keyboard only without needing a mouse.
+  * After Statement: The system shall allow the student to complete the core booking walkthrough (SCREENS 1 to 3) and the booking management walkthrough (SCREENS 4 to 6) using only a keyboard navigation without requiring a mouse.
+
+## 3. Reflection
