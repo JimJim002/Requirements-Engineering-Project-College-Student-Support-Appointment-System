@@ -32,7 +32,7 @@
 * Open Question: Is it required for the user to enter a reason of cancellation or is it completely optional for the cancellation process (mandatory vs optional).
 
 ## 5. Quality Checkpoint
-* Demonstrated Correction: FR-04 new after statement separates two concerns so that it only focuses on one concern NFR-C03 new after statement provides better clarity for the scope of the booking walkthrough.
+* Demonstrated Correction: FR-04 new after statement separates two concerns so that it only focuses on one concern. NFR-C03 new after statement provides better clarity for the scope of the booking walkthrough.
 * Unresolved Question: Needs confirmation from administrative staff on whether entering a cancellation reason is mandatory or optional.
 
 ## 6. Reflection
