@@ -13,4 +13,17 @@
 3. US-03 AC: Given that a student would be on the "My Bookings" screen (SCREEN 4), when they select an existing booking they want to update on the "Update Booking" screen (SCREEN 5) or cancel it on the "Cancel Booking" screen (SCREEN 6), the booking would either be updated, saved and frees the previously booked slot, or the booking would be cancelled and frees the cancelled booking slot.
 4. US-04 AC: Given that a support member or a student mentor is logged into the system into the section where they could manage their schedule, when they set and save the valid working hours and date without conflicts, those updated time slots would then become available for students to be able to view and book on the "Book Appointment" screen (SCREEN 2).
 
-## 2. 
+## 2. Unresolved Rule (as an Open Question)
+* Cancellation Reasoning (Mandatory VS Optional): When the authorised user is on the "Cancel Appointment" screen (SCREEN 6), would it be mandatory to have the user fill out a reason for their cancellation for clarification purposes or is it a completely optional field they don't need to enter a reason for? Who could answer? Administrative Staff
+
+## 3. Prioritised Product Backlog
+### Order | Item | Supported / Candidate | Reason
+* 1 | US-01 and US-02: Filter support services, view available slots, book appointments ad receive confirmation notifications. | Supported | It is the core student booking workflow without conflicts or double-booking.
+* 2 | US-03: Update and cancel existing bookings. | Supported | Frees up old or cancelled slots for other students to book.
+* 3 | US-04: Staff member and student mentor sets availability. | Supported | Allows staff members and student mentors to update and set their available working hours so that students can see the valid slots they can book.
+* 4 | External Contractor Restrictions | Candidate | Protects student data privacy before an external contractor accesses the system.
+* 5 | Automatic Notifications | Supported | Reduces the cases of missed appointments by keeping the students notified of their bookings, updates and cancellations.
+
+## 4. Reflection
+
+
