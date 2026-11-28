@@ -18,7 +18,7 @@
 
 ## 3. Prioritised Product Backlog
 ### Order | Item | Supported / Candidate | Reason
-* 1 | US-01 and US-02: Filter support services, view available slots, book appointments ad receive confirmation notifications. | Supported | It is the core student booking workflow without conflicts or double-booking.
+* 1 | US-01 and US-02: Filter support services, view available slots, book appointments and receive confirmation notifications. | Supported | It is the core student booking workflow without conflicts or double-booking.
 * 2 | US-03: Update and cancel existing bookings. | Supported | Frees up old or cancelled slots for other students to book.
 * 3 | US-04: Staff member and student mentor sets availability. | Supported | Allows staff members and student mentors to update and set their available working hours so that students can see the valid slots they can book.
 * 4 | External Contractor Restrictions | Candidate | Protects student data privacy before an external contractor accesses the system.
