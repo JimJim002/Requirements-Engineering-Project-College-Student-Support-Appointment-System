@@ -19,7 +19,7 @@
 
 ### NFR-C03
 * Before Statement: The system shall allow the student to complete their booking journey using keyboard only without needing a mouse.
-* After Statement: The system shall allow the student to complete the core booking walkthrough and the booking management walkthrough using only a keyboard navigation without requiring a mouse.
+* After Statement: The system shall allow the student to complete the core booking walkthrough (SCREENS 1 to 3) and the booking management walkthrough (SCREENS 4 to 6) using only a keyboard navigation without requiring a mouse.
 * Source: Week 7 (Planned User Journey) and Week 8 (Seven-Field Catalogue): The after statement improves on the clarification of the scope of the booking walkthrough that the before statement lacks.
 
 ## 3. Traceability Links
