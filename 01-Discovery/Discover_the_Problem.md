@@ -44,9 +44,9 @@ They are trained into hosting peer-led support systems and assist in the basic i
 4. External contractors may find it difficult to access the internal college authentication system, leading to booking fragmentation.
 
 ## 5. Goals
-1. To provide a complete transparency of when appointmens are available to reduce confusion and waiting times for the students.
+1. To provide a complete transparency of when appointments are available to reduce confusion and waiting times for the students.
 2. To minimize manual appointments by staff by transitioning from spreadsheets and emails to automated scheduling.
-3. To prevent the possibility of double booking by automating the calenders synchronisation.
+3. To prevent the possibility of double booking by automating the calendars synchronisation.
 4. Student privacy must be protected by restricting data access by using department-specific viewing permissions.
 
 ## 6. Scope
