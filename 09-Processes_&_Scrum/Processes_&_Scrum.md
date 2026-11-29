@@ -2,10 +2,10 @@
 
 ## 1. User Stories & Acceptance Criteria
 ### User Stories
-1. US-01: As a student, I want to be able to filter support services by the department, service type and staff member / student mentor, and to be able to view the available time slots for a selected date, so that I am able to find the correct support service I require without fearing of booking the wrong support service.
-2. US-02: As a student, I want to be able to book an appointment that is available using a valid date and to receive confirmation, so that I am assured that my booking has been successfully made without any conflicts.
-3. US-03: As a student, I want to be able to either reschedule or cancel an existing booking I have made from my booking list, so that I can adjust my schedule and free up vacant time slots for other students to book.
-4. US-04: As a support staff member or a student mentor, I want to able to set and update my available working hours and dates, so that students can only view and book appointments where I am actually available.
+1. US-01 (FR-01, CFR-01): As a student, I want to be able to filter support services by the department, service type and staff member / student mentor, and to be able to view the available time slots for a selected date, so that I am able to find the correct support service I require without fearing of booking the wrong support service.
+2. US-02 (FR-02, FR-03, FR-04, CFR-02): As a student, I want to be able to book an appointment that is available using a valid date and to receive confirmation, so that I am assured that my booking has been successfully made without any conflicts.
+3. US-03 (CFR-05, CFR-06, CFR-07): As a student, I want to be able to either reschedule or cancel an existing booking I have made from my booking list, so that I can adjust my schedule and free up vacant time slots for other students to book.
+4. US-04 (CFR-08): As a support staff member or a student mentor, I want to able to set and update my available working hours and dates, so that students can only view and book appointments where I am actually available.
 
 ### Acceptance Criteria
 1. US-01 AC: Given that a student would be on the "Browse Support Services" screen (SCREEN 1), when they select the department, service type, and staff / mentor, only the matching support service based on the information they selected/entered would be displayed.
