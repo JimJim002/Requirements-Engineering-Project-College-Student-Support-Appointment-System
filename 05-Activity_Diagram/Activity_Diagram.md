@@ -87,3 +87,4 @@ Student Support Service Appointments - Booking & Management
 * The standards were utilised for the activity diagram - the initial state as the starting point, the final state as the end point, the activity state for the actions and what they do, the control flow for showing what one action or decision leads to, and decisions/guards to show multiple outcomes that could happen within a single action.
 
 ## 8. Reflection
+Upon the completion of the Activity Modelling phase, mapping the booking, viewing, updating, cancelling and setting the availability for the system helps in understanding how the system workflow operates. The current challenge is to try to ensure that emergency cancellations by the staff or mentors can handle with existing student bookings without any confusion.
