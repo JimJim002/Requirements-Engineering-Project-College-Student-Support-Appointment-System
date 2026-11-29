@@ -25,5 +25,5 @@
 * 5 | Automatic Notifications | Supported | Reduces the cases of missed appointments by keeping the students notified of their bookings, updates and cancellations.
 
 ## 4. Reflection
-
+Upon the completion of the Processes and Scrum phase, translating functional and candidate specifications into structured user stories made each user goal testable within an iterative Scrum workflow. However, without a live stakeholder review to confirm the story priorities and policies around cancellation/rescheduling window and mandatory booking fields, any unconfirmed assumptions must remain and tagged as provisional.
 
