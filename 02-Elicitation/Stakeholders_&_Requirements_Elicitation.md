@@ -74,3 +74,4 @@ CFR-03 "The system shall allow the support staff members and student mentors to 
 CFR-04 "The system shall allow administrators to assign a guest/contractor role to external users, restricting data access only to their booked students."
 
 ## 6. Reflection
+Upon the completion of the Elicitation phase, identifying the stakeholders, their needs and their concerns, gave better clarification in the differences of how each stakeholder operates with the system. The main challenge for now is to find the right balance of fulfilling the needs of those stakeholders without any conflicts between them. Since no interview has occurred, the key operational policies, such as the no-show penalties and the and the cancellation/rescheduling window, remains to be unconfirmed rather than being fixed rules.
