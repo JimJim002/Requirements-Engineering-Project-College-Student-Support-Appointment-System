@@ -11,7 +11,7 @@
 8. Different staff may have different appointment types and availability.
  
 ## 2. Assumptions
-1. Staff may have the ability to set boundaries for their calenders, defining set work hours, breaks, and holidays where any bookings made at those hours are not accepted and are blocked.
+1. Staff may have the ability to set boundaries for their calendars, defining set work hours, breaks, and holidays where any bookings made at those hours are not accepted and are blocked.
 2. All the students and staff may have access to devices other than phones, such as tablets or laptops.
 3. The college may have an authentication system already implemented for verifying students.
 4. The duration of the appointments may be varied around 30 to 60 minutes based on the service type, where they can't be scheduled on an open-ended basis.
