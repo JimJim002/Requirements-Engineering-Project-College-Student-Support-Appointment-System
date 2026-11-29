@@ -38,3 +38,4 @@ Booking referencing, mandatory/optional cancellation reasons are unconfirmed yet
 * Rounded rectangles were used to act as confirmation notifications and action buttons. Text labels and dashed comments are used to clarify how the system functions.
 
 ## 5. Reflection
+Upon the completion of the Wireframing phase, by sketching low-fidelity screens (SCREENS 1 to 6), this provides a better visual understanding how the booking and management workflow would operate within the system. The only things unconfirmed is whether or not the cancellation reason is mandatory or optional for input.
