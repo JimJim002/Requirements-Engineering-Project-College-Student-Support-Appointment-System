@@ -107,3 +107,4 @@ CFR-04 "The system shall allow administrators to assign a guest/contractor role 
 4. How are appointments updated or cancelled when it comes to appointments with external contractors, considering they also operate outside college hours?
 
 ## 5. Reflection
+Upon the completion of the Use Case Modelling phase, creating the use case diagram helps define the system's boundaries and gives visualisation of how each actor interacts with the system. Within the diagram, there is an uncertainty of whether or not student mentors and staff members are able to create bookings directly for students using the same booking flow for UC-01 or does it require a separated staff-assisted booking process.
