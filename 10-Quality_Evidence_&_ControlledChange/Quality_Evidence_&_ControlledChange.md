@@ -36,3 +36,4 @@
 * Unresolved Question: Needs confirmation from administrative staff on whether entering a cancellation reason is mandatory or optional.
 
 ## 6. Reflection
+Upon the completion of the Quality, Evidence and Controlled Change phase, auditing the required catalogue against the quality criteria where FR-04 contained multiple concerns, by refining it into a single, testable requirement for booking creation while keeping the confirmation notification within CFR-02. The challenge now is to maintain a strict traceability across the requirements, the UML diagrams, and the wireframes when a specification is marked as candidate. Also using the "PROPOSED - requires confirmation" ensures that unconfirmed assumptions are not taken as facts.
