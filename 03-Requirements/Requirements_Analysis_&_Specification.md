@@ -130,7 +130,5 @@ Who could answer? - Administrative Staff & IT/Technicians
 4. WHY? To ensure that the system is fast, efficient and responsive so that the staff can quickly confirm the details for the user.
 5. HOW? To verify, use an online or a physical stopwatch to measure the time it takes for the system to get the search results once the user presses the submission button/input to submit their request, and record and check the consistency of the time each test (between 2 to 3 seconds).
 
-## 6. Project Application
-?
-
 ## 7. Reflection
+Upon the completion of the Requirements Specification phase, by utilising the ideas in the Discovery phase and making them into structured functional and candidate requirements, there is an established baseline of what the system must do to prevent cases of double-booking and managing appointments. The challenge now is to keep the proposed unconfirmed requirements from the confirmed requirements from the scenario so that the unverified assumptions are not considered as facts.
