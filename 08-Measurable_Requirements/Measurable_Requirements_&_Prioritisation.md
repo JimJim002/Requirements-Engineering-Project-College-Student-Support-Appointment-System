@@ -73,3 +73,4 @@
 3. Is the booking reference number a necessity for the system to have? Who could answer? IT/Technicians & Administrative Staff
 
 ## 6. Reflection
+Upon the completion of the Measurable Requirements phase, including clear thresholds and applying the MoSCoW prioritisation made it easy to clarify any weak NFR that wasn't specifying what the system needs to exactly do. It also ensures that cases of double-booking gets reduced.
