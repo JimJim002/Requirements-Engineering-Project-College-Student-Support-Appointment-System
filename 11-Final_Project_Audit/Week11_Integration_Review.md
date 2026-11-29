@@ -42,10 +42,14 @@
     * Week 10 markdown (Selected Requirements from the Seven-Field Catalogue, Genuine Defects with Before/After statements, Traceability Links, Walkthrough & Open Question)
 
 ### GitHub history and report link
-
+* Status: Completed
+* Evidence:
+   * Requirements Project Report (9 GitHub: evidence of evolving requirements works)
 
 ### AI Use Record
-
+* Status: Completed
+* Evidence:
+    * Requirements Project Report (10 AI Use Record) - Documented the use of Google Gemini from the 26th to 28th of November to proofread typos and inconsistencies that needed attention.
 
 ## 2. Justified Fixes
 ### FR-04
@@ -63,3 +67,4 @@
   * After Statement: The system shall allow the student to complete the core booking walkthrough (SCREENS 1 to 3) and the booking management walkthrough (SCREENS 4 to 6) using only a keyboard navigation without requiring a mouse.
 
 ## 3. Reflection
+Upon the completion of the Final Review phase, cross-checking the requirements specification, the UML diagrams, the low-fidelity prototype, the user stories (with acceptance criteria), and traceability ensures that everything has been completed and included within the report document. Also justifying fixes such as NFR-C03 and FR-04 ensures that they are refined. The last step was to review and check for any inconsistencies that may have been overlooked so that no confirmed requirement contradicts with an unconfirmed candidate assumption or the wireframe flow.
