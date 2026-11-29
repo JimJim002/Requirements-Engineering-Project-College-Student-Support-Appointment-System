@@ -95,3 +95,4 @@ It's been stated that the administrators can assign the guest/contractor role to
 * Meanwhile, IT/Technicians and the NFR-01 was excluded as technical deployments are mainly outside the system's domain.
 
 ## 8. Reflection
+Upon the completion of the Domain Modelling phase, utilising the core domains entities reassures the single-booking rule through clear multiplicities and preventing unconfirmed fields by marking them as candidates attributes. The only challenge is that the visibility rules the external contractor has that requires confirmation by the stakeholders.
