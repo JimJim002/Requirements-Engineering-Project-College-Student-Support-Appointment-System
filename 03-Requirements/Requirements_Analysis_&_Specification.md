@@ -130,5 +130,5 @@ Who could answer? - Administrative Staff & IT/Technicians
 4. WHY? To ensure that the system is fast, efficient and responsive so that the staff can quickly confirm the details for the user.
 5. HOW? To verify, use an online or a physical stopwatch to measure the time it takes for the system to get the search results once the user presses the submission button/input to submit their request, and record and check the consistency of the time each test (between 2 to 3 seconds).
 
-## 7. Reflection
+## 6. Reflection
 Upon the completion of the Requirements Specification phase, it's clear that vague or subjective terms in requirements can make it hard to understand, as without a clear threshold, it's hard to determine what exactly is required for the system to function the way the stakeholders wants it to function. There is still some things required, such as the rules of the minimum cancellation/rescheduling window. Administrative staff could provide the answer necessary of when a booking could be cancelled/rescheduled with the minimum window.
