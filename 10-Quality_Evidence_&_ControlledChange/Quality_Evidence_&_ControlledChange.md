@@ -24,7 +24,7 @@
 
 ## 3. Traceability Links
 ### Source | Requirement | Model / Prototype | Planned Check
-* Students can update their booked appointments by a new expected date and a new available time slot when needing to adapt to their schedule changes. | CFR-06, US-03 | UC-03 of Use Case Diagram, "UPDATE" route of Activity Diagram, SCREEN 4 ("My Bookings") to SCREEN 5 ("Update Appointment") | Walkthrough on the "Update Appointment" screen (SCREEN 5) - select a expected new date and check its availability, if it's valid select an available time slot then confirm the changes. The system should save and update the updated booking and free the old slot so it can be available again.
+* Students can update their booked appointments by a new expected date and a new available time slot when needing to adapt to their schedule changes. | CFR-06, US-03 | UC-03 of Use Case Diagram, "UPDATE" route of Activity Diagram, SCREEN 4 ("My Bookings") to SCREEN 5 ("Update Appointment") | Walkthrough on the "Update Appointment" screen (SCREEN 5) - select an expected new date and check its availability, if it's valid select an available time slot then confirm the changes. The system should save and update the updated booking and free the old slot so it can be available again.
 * Support staff and student mentors can save and set their available working hours so students can only view the valid time slots. | CFR-08, US-04 | UC-06 of the Use Case Diagram, TimeSlot entity of the Class Diagram | Use the TimeSlot attributes in the Class Diagram to check that the staff member and student mentor available dates and times are stored properly when the students views it in SCREEN 2 ("Book Appointment").
 
 ## 4. Walkthrough & Open Question
